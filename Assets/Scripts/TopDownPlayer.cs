@@ -40,7 +40,8 @@ public class TopDownPlayer : MonoBehaviour
         {
             frameTimer -= Time.deltaTime;
             if (frameTimer <= 0f)
-            {
+                if (currentSprites != null && currentSprites.Length > 0)
+                {
                 frameTimer = frameTime;
                 frameIndex += 1;
                 if (frameIndex >= currentSprites.Length) { frameIndex = 0; }

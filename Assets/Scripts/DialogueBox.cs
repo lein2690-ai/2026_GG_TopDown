@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine.UI;
 public class DialogueBox : MonoBehaviour
 {
     public GameObject panel;
@@ -12,6 +13,7 @@ public class DialogueBox : MonoBehaviour
     public bool isOpen = false;
     public Talk nearTalk;
     public Door nearDoor;   // 추가
+    public Image portraitImage;
     private Talk current;
     private int index = 0;
     private bool choosing = false;
@@ -45,6 +47,14 @@ public class DialogueBox : MonoBehaviour
         bodyText.text = current.lines[index].text;
         bool last = index == current.lines.Length - 1;
         if (last && current.choice1 != "") { ShowChoices(); }
+        Sprite face = current.lines[index].portrait;   // 추가
+        portraitImage.sprite = face;   // 추가
+        portraitImage.gameObject.SetActive(face != null);   // 추가
+        {
+            // 추가: 설정한 크기로 UI 사이즈 변경
+            portraitImage.rectTransform.sizeDelta = current.lines[index].portraitSize;
+        }
+
     }
     void Next()
     {
