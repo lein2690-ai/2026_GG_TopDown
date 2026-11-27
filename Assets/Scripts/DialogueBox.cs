@@ -1,6 +1,7 @@
-using UnityEngine;
-using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 public class DialogueBox : MonoBehaviour
 {
@@ -17,6 +18,7 @@ public class DialogueBox : MonoBehaviour
     private Talk current;
     private int index = 0;
     private bool choosing = false;
+    public UnityEvent onDialogueEnd;
     void Update()
     {
         Keyboard kb = Keyboard.current;
@@ -82,5 +84,7 @@ public class DialogueBox : MonoBehaviour
         isOpen = false;
         panel.SetActive(false);
         choicePanel.SetActive(false);
+        onDialogueEnd?.Invoke();
+        onDialogueEnd = null; // 다음 대화에 영향을 주지 않도록 초기화
     }
 }

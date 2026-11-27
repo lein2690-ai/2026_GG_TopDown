@@ -50,4 +50,8 @@ public class TopDownPlayer : MonoBehaviour
         else { frameIndex = 0; }
         sr.sprite = currentSprites[frameIndex];
     }
+    public void TeleportTo(Transform destination)
+    {
+        transform.position = destination.position;
+    }
 }

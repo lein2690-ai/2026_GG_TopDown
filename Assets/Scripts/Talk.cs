@@ -9,9 +9,11 @@ public class Talk : MonoBehaviour
     public UnityEvent onChoice2;
     public GameObject prompt;
     public DialogueBox dialogueBox;
+    public UnityEvent onTalkEnd;
     public void Say()
     {
         dialogueBox.Open(this);
+        dialogueBox.onDialogueEnd = onTalkEnd;
     }
 
     void OnTriggerEnter2D(Collider2D other)
