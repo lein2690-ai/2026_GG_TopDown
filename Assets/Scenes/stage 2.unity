@@ -1395,8 +1395,8 @@ Transform:
   m_GameObject: {fileID: 106374162}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 20.3769, y: -82.3233, z: 0}
-  m_LocalScale: {x: 16.792501, y: 4.00127, z: 1}
+  m_LocalPosition: {x: 20.4272, y: -82.3233, z: 0}
+  m_LocalScale: {x: 16.893257, y: 4.00127, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1772,15 +1772,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
-    text: ...
+    text: "...\uC73D"
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uC544\uBB34\uB3C4 \uC5C6\uB124...?"
+    text: "\uBB50\uC57C... "
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uBB54\uAC00... \uC774\uC0C1\uD558\uC9C0\uB9CC \uC77C\uB2E8 \uB098\uAC00\uBCFC\uAE4C?"
+    text: "\uADF8 \uC0AC\uB78C\uC740 \uAC14\uB098?"
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: ......
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uBB54\uAC00... \uC774\uC0C1\uD558\uB124. "
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uC77C\uB2E8 \uB098\uAC00\uBCFC\uAE4C? "
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   choice1: 
@@ -2041,7 +2053,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.04}
+    oldSize: {x: 1, y: 1.02}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -3437,8 +3449,83 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uC65C \uC544\uC9C1\uB3C4 \uC5EC\uAE30\uC5D0 \uC788\uB294 \uAC70\uC57C..."
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uB2E4\uC790\uC774 \uC624\uC0AC\uBB34"
+    text: "\uCF54\uD1A0\uD558..."
+    portrait: {fileID: -6470460504253458178, guid: 475f1044d305ac74385b2fdca026c65b, type: 3}
+    portraitSize: {x: 700, y: 1000}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: ...
-    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uCF54\uD1A0\uD558. "
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uB108\uD55C\uD14C\uB3C4 \uD574\uB458 \uB9D0\uC774 \uC788\uC5B4. "
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uC544\uB0D0... \uB9D0\uD558\uC9C0 \uB9D0\uC544\uC918..."
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uC5BC\uB978 \uCE58\uB8CC\uD558\uB7EC \uAC00\uC790....\uC751?"
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uCF54\uD1A0\uD558, \uB2E4\uC790\uC774\uC640 \uAC19\uC774 \uC0AC\uB78C\uC744
+      \uAD6C\uD558\uB294 \uD3B8\uC5D0 \uC11C \uC918."
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uADF8\uAC8C \uB108\uD55C\uD14C\uB3C4 \uC88B\uACE0... \uBB34\uC5C7\uBCF4\uB2E4
+      \uB0B4\uAC00 \uBC14\uB77C\uB294 \uC77C\uC774\uC57C."
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uB098\uD55C\uD14C\uB3C4 \uC88B\uC740 \uAC78... \uC5B4\uB5BB\uAC8C \uC54C\uC544..."
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uADF8\uC57C \uB09C \uB108\uC758 \uAC00\uC871\uC774\uC796\uC544."
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "...\uC54C\uACA0\uC5B4. "
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uADF8\uB807\uAC8C \uD560\uAC8C."
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uC0AC\uB78C\uC740 \uC790\uC2E0\uC744 \uAD6C\uC81C\uD558\uAE30 \uC704\uD574
+      \uC0B4\uC544\uAC04\uB2E4, \uB77C\u2026"
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uACFC\uC5F0 \uADF8 \uB9D0\uB300\uB85C\uC57C."
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\u2026\uCE74\uB808\uAC00 \uBA39\uACE0 \uC2F6\uAD70\u2026"
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\u2026"
+    portrait: {fileID: 4130640169021434097, guid: 49071a7bb3ff7f64c8a238d7b17516fa, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: 
+    text: "\uD3B8\uD788 \uC26C\uC5B4, \uC624\uB2E4..."
+    portrait: {fileID: 0}
+    portraitSize: {x: 700, y: 900}
+  - speaker: 
+    text: "\uB108\uC758 \uAC00\uC871, \uC624\uB2E4 \uCF54\uD1A0\uD558\uAC00."
+    portrait: {fileID: 0}
     portraitSize: {x: 700, y: 900}
   choice1: 
   choice2: 
@@ -3452,7 +3539,19 @@ MonoBehaviour:
   dialogueBox: {fileID: 0}
   onTalkEnd:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1567263068}
+        m_TargetAssemblyTypeName: ScreenFader, Assembly-CSharp
+        m_MethodName: CloseEyes
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &318882608
 Transform:
   m_ObjectHideFlags: 0
@@ -4561,7 +4660,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 435508780}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -5513,7 +5612,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 1.775
+  orthographic size: 2.02
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -12080,7 +12179,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 783153585}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -12822,9 +12921,10 @@ MonoBehaviour:
   - {fileID: 654738095}
   - {fileID: 836593018}
   - {fileID: 744020848}
-  runSpeed: 5.5
+  runSpeed: 6.5
   playerMoveScript: {fileID: 591783088}
-  playerAnimator: {fileID: 591783088}
+  fadeImage: {fileID: 1567263066}
+  fadeDuration: 1.5
   nextSceneName: stage 3
 --- !u!1 &859393502
 GameObject:
@@ -13777,7 +13877,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uC5B4?"
+    text: ...?
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
@@ -13797,15 +13897,11 @@ MonoBehaviour:
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uCE68\uCC29\uD558\uC790."
+    text: "\uD558..."
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uC0DD\uAC01\uD574."
-    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
-    portraitSize: {x: 700, y: 900}
-  - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uBB34\uC2A8 \uC77C\uC774 \uC77C\uC5B4\uB09C \uAC74\uC9C0."
+    text: "\uC65C \uC774\uB7F0 \uC77C\uC774 \uC77C\uC5B4\uB09C \uAC70\uC9C0...?"
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: ???
@@ -13828,10 +13924,10 @@ MonoBehaviour:
     text: "\uC8FD\uC5B4."
     portrait: {fileID: 0}
     portraitSize: {x: 300, y: 500}
-  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4"
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uC54C\uACE0 \uC788\uC5B4."
-    portrait: {fileID: 0}
-    portraitSize: {x: 300, y: 500}
+    portrait: {fileID: -4178046375966092550, guid: b6b26be48567df34fa6b31e2034ac41f, type: 3}
+    portraitSize: {x: 700, y: 1150}
   - speaker: "\uCF54\uD1A0\uD558"
     text: '!!!'
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
@@ -13841,16 +13937,21 @@ MonoBehaviour:
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uC774\uAC8C \uB0B4\uAC00 \uC5EC\uAE30\uC5D0 \uAC07\uD78C \uC774\uC720\uB77C\uACE0?"
+    text: "\uC544\uAE4C \uADF8 \uC0AC\uB78C\uC758 \uC774\uB2A5\uB825\uC740 \uC9C4\uC9DC\uC600\uB098\uBCF4\uB124."
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uADFC\uB370 \uC774\uAC8C \uB0B4\uAC00 \uC5EC\uAE30\uC5D0 \uAC07\uD78C
+      \uC774\uC720\uB77C\uACE0?"
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uC624\uB2E4\uAC00 \uC8FD\uC73C\uB7EC \uAC00\uB294 \uAC8C...?"
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
     text: "\uC124\uB9C8 \uC774 \uBAA8\uB4E0 \uAC78 \uBCF4\uC2A4\uAC00 \uACC4\uD68D\uD55C
       \uAC78\uAE4C..."
-    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
-    portraitSize: {x: 700, y: 900}
-  - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uC5B4\uC9F8\uC11C? "
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
@@ -13860,6 +13961,10 @@ MonoBehaviour:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "\uC77C\uB2E8 \uD0C8\uCD9C\uD574\uC11C \uC624\uB2E4\uB97C \uCC3E\uC790."
     portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: 
+    text: "\uADF8\uB3D9\uC548 \uC624\uB2E4\uAC00 \uBB34\uC0AC\uD558\uAE38..."
+    portrait: {fileID: 0}
     portraitSize: {x: 700, y: 900}
   choice1: 
   choice2: 
@@ -439319,8 +439424,8 @@ Transform:
   m_GameObject: {fileID: 1219189013}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 20.4539, y: -82.2752, z: 0}
-  m_LocalScale: {x: 16.76729, y: 4.026115, z: 1}
+  m_LocalPosition: {x: 20.4631, y: -82.2752, z: 0}
+  m_LocalScale: {x: 16.785732, y: 4.026115, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -439483,6 +439588,7 @@ RectTransform:
   - {fileID: 1508904029}
   - {fileID: 867486369}
   - {fileID: 2030355068}
+  - {fileID: 1567263071}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -439712,7 +439818,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.04}
+    oldSize: {x: 1, y: 1.02}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -440790,7 +440896,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1374202771}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
@@ -441989,8 +442095,8 @@ Transform:
   m_GameObject: {fileID: 1454132339}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 20.368, y: -86.7848, z: 0}
-  m_LocalScale: {x: 16.794085, y: 3.8842864, z: 1}
+  m_LocalPosition: {x: 20.4155, y: -86.7848, z: 0}
+  m_LocalScale: {x: 16.88981, y: 3.8842864, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -443154,6 +443260,166 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1140649632}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1567263065
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1567263071}
+  - component: {fileID: 1567263070}
+  - component: {fileID: 1567263066}
+  - component: {fileID: 1567263069}
+  - component: {fileID: 1567263068}
+  - component: {fileID: 1567263067}
+  m_Layer: 5
+  m_Name: FadePanel (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1567263066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567263065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -1497015750, guid: 2988b783ebe5d2e4f9f731d7b5c9f3f9, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &1567263067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567263065}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Talk
+  lines:
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "...\uC74F"
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uADF8 \uC0AC\uB78C\uC740 \uAC14\uB098?"
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: ......
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uBB54\uAC00... \uC774\uC0C1\uD558\uB124. "
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: "\uC77C\uB2E8 \uB098\uAC00\uBCFC\uAE4C? "
+    portrait: {fileID: -855298285791758126, guid: d4412ef87412e6547951be1e0b356840, type: 3}
+    portraitSize: {x: 700, y: 900}
+  choice1: 
+  choice2: 
+  onChoice1:
+    m_PersistentCalls:
+      m_Calls: []
+  onChoice2:
+    m_PersistentCalls:
+      m_Calls: []
+  prompt: {fileID: 0}
+  dialogueBox: {fileID: 1224488469}
+  onTalkEnd:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1567263068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567263065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69f5011251698074eb5dc67ff713b3b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ScreenFader
+  fadePanel: {fileID: 1567263069}
+  fadeDuration: 2.5
+  skillLight: {fileID: 0}
+  maxLightIntensity: 3
+  lightDuration: 0.001
+  blackScreenWaitTime: 3
+  onEyesClosed:
+    m_PersistentCalls:
+      m_Calls: []
+  onEyesOpened:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!225 &1567263069
+CanvasGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567263065}
+  m_Enabled: 1
+  m_Alpha: 0
+  m_Interactable: 1
+  m_BlocksRaycasts: 1
+  m_IgnoreParentGroups: 0
+--- !u!222 &1567263070
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567263065}
+  m_CullTransparentMesh: 1
+--- !u!224 &1567263071
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1567263065}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1224488473}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -0.00012207031, y: -0.8138428}
+  m_SizeDelta: {x: 0, y: -1.6276}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1569510439
 GameObject:
   m_ObjectHideFlags: 0
@@ -443345,7 +443611,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.04}
+    oldSize: {x: 1, y: 1.02}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -447582,8 +447848,8 @@ Transform:
   m_GameObject: {fileID: 2059536982}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 20.3984, y: -86.752, z: 0}
-  m_LocalScale: {x: 16.854544, y: 3.9499307, z: 1}
+  m_LocalPosition: {x: 20.4181, y: -86.752, z: 0}
+  m_LocalScale: {x: 16.893309, y: 3.9499307, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}

@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 
 public class StageEventSequence : MonoBehaviour
@@ -21,7 +22,10 @@ public class StageEventSequence : MonoBehaviour
 
     [Header("외부 컴포넌트 제어(선택)")]
     public Behaviour playerMoveScript; // 평소 플레이어 이동 스크립트
-    public Animator playerAnimator;    // Animator를 쓰는 경우에만 연결(안 쓰면 비움)
+
+    [Header("화면 암전 (Fade Out) 설정")]
+    public Image fadeImage;          // Canvas 아래 FadePanel 또는 ScreenFader의 Image
+    public float fadeDuration = 1.5f; // 검은 화면으로 전환되는 시간(초)
 
     [Header("다음 씬")]
     public string nextSceneName;
@@ -47,6 +51,15 @@ public class StageEventSequence : MonoBehaviour
         {
             cachedTopDownPlayer = td;
         }
+
+        // 씬 시작 시 페이드 이미지가 있으면 투명하게 초기화
+        if (fadeImage != null)
+        {
+            Color c = fadeImage.color;
+            c.a = 0f;
+            fadeImage.color = c;
+            fadeImage.gameObject.SetActive(true);
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
@@ -67,9 +80,8 @@ public class StageEventSequence : MonoBehaviour
 
     private IEnumerator RunSequence()
     {
-        // 1. 플레이어 조작 정지 및 물리 속도 초기화
+        // 1. 플레이어 조작 정지
         SetPlayerControlEnabled(false);
-       
 
         // 2. 메인카메라를 3번 위치로 이동
         cameraFollow.SetCustomTarget(cameraFocusTarget.position);
@@ -88,15 +100,10 @@ public class StageEventSequence : MonoBehaviour
 
         // 5. 2번 경로를 따라 플레이어 이동 + 스프라이트 걷기 재생
         yield return StartCoroutine(MoveAlongWaypoints());
-
-        // 6. 이벤트 이동 종료 후 평소 조작 스크립트 복구
-        SetPlayerControlEnabled(true);
     }
 
     private IEnumerator MoveAlongWaypoints()
     {
-       
-
         float frameTimer = 0f;
         int frameIndex = 0;
         bool movingLeft = true;
@@ -128,14 +135,12 @@ public class StageEventSequence : MonoBehaviour
             player.position = target;
         }
 
-        // 이동 종료 시 해당 방향의 첫 스프라이트로 복귀
+        // 이동 종료 시 기본 스프라이트 정지
         Sprite[] frames = GetWalkFrames(movingLeft);
         if (playerSr != null && frames != null && frames.Length > 0 && frames[0] != null)
         {
             playerSr.sprite = frames[0];
         }
-
-        
     }
 
     private void StepWalkSprite(bool movingLeft, ref float frameTimer, ref int frameIndex)
@@ -181,12 +186,30 @@ public class StageEventSequence : MonoBehaviour
     private IEnumerator RunMainTalkAndNextScene()
     {
         SetPlayerControlEnabled(false);
-      
 
-        // 6. 3번 영역 진입 시 본 대화 진행
+        // 1. 대화 진행 및 종료 대기
         yield return StartCoroutine(PlayTalkAndWait(mainTalk));
 
-        // 7. 대화 종료 후 다음 씬 이동
+        // 2. 대화 종료 후 화면을 검게 전환 (Fade Out)
+        if (fadeImage != null)
+        {
+            fadeImage.gameObject.SetActive(true);
+            float timer = 0f;
+            Color color = fadeImage.color;
+
+            while (timer < fadeDuration)
+            {
+                timer += Time.deltaTime;
+                color.a = Mathf.Clamp01(timer / fadeDuration);
+                fadeImage.color = color;
+                yield return null;
+            }
+
+            color.a = 1f;
+            fadeImage.color = color;
+        }
+
+        // 3. 암전이 완료된 후 다음 씬으로 전환
         if (!string.IsNullOrEmpty(nextSceneName))
         {
             SceneManager.LoadScene(nextSceneName);
