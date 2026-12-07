@@ -3504,7 +3504,7 @@ MonoBehaviour:
     portraitSize: {x: 700, y: 900}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uC0AC\uB78C\uC740 \uC790\uC2E0\uC744 \uAD6C\uC81C\uD558\uAE30 \uC704\uD574
-      \uC0B4\uC544\uAC04\uB2E4, \uB77C\u2026"
+      \uC0B4\uC544\uAC04\uB2E4, \uB77C..."
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
@@ -3512,11 +3512,11 @@ MonoBehaviour:
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\u2026\uCE74\uB808\uAC00 \uBA39\uACE0 \uC2F6\uAD70\u2026"
+    text: "...\uCE74\uB808\uAC00 \uBA39\uACE0 \uC2F6\uAD70..."
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\u2026"
+    text: ...
     portrait: {fileID: 4130640169021434097, guid: 49071a7bb3ff7f64c8a238d7b17516fa, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: 
@@ -5612,7 +5612,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 2.02
+  orthographic size: 1.57
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -6145,21 +6145,25 @@ MonoBehaviour:
   - {fileID: -1725038746969499532, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: -7650205880916381848, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: -1725038746969499532, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
+  - {fileID: -7650205880916381848, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   upSprites:
   - {fileID: -5727873996734285535, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 7398378741750166034, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: -2033313749957498338, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 7398378741750166034, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
+  - {fileID: -2033313749957498338, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   leftSprites:
   - {fileID: 3799701653222721667, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 8259676114039168021, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: -4210373087938434568, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 8259676114039168021, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
+  - {fileID: -4210373087938434568, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   rightSprites:
   - {fileID: 9152500620196481185, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 23405078534976537, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 1321429885180113053, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   - {fileID: 23405078534976537, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
+  - {fileID: 1321429885180113053, guid: 5cd8eaceff4fe6a4182e08b34bd3a6fa, type: 3}
   dialogueBox: {fileID: 0}
 --- !u!1 &595224575
 GameObject:
@@ -7068,7 +7072,7 @@ Transform:
   m_GameObject: {fileID: 744020847}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.103, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12924,7 +12928,7 @@ MonoBehaviour:
   runSpeed: 6.5
   playerMoveScript: {fileID: 591783088}
   fadeImage: {fileID: 1567263066}
-  fadeDuration: 1.5
+  fadeDuration: 2
   nextSceneName: stage 3
 --- !u!1 &859393502
 GameObject:
@@ -443370,10 +443374,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ScreenFader
   fadePanel: {fileID: 1567263069}
-  fadeDuration: 2.5
-  skillLight: {fileID: 0}
-  maxLightIntensity: 3
-  lightDuration: 0.001
+  fadeDuration: 1
+  skillLight: {fileID: 801975747}
+  maxLightIntensity: 0
+  lightDuration: 0
   blackScreenWaitTime: 3
   onEyesClosed:
     m_PersistentCalls:
@@ -443390,7 +443394,7 @@ CanvasGroup:
   m_GameObject: {fileID: 1567263065}
   m_Enabled: 1
   m_Alpha: 0
-  m_Interactable: 1
+  m_Interactable: 0
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
 --- !u!222 &1567263070

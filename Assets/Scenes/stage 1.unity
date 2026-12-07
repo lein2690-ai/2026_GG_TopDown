@@ -1593,7 +1593,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Talk
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
+    text: "\uADF8\uB798, \uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
     portrait: {fileID: -4178046375966092550, guid: b6b26be48567df34fa6b31e2034ac41f, type: 3}
     portraitSize: {x: 700, y: 1150}
   choice1: 
@@ -1807,7 +1807,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.04}
+    oldSize: {x: 1, y: 1.02}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -4440,7 +4440,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 1.49
+  orthographic size: 1.57
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -4511,6 +4511,8 @@ MonoBehaviour:
   dialogueBox: {fileID: 1508904028}
   smoothSpeed: 5
   talkOffsetY: 1.5
+  useCustomTarget: 0
+  customTargetPos: {x: 0, y: 0, z: 0}
 --- !u!1 &519894246
 GameObject:
   m_ObjectHideFlags: 0
@@ -5643,8 +5645,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.14831549, y: -0.010360482}
-  m_Radius: 0.18475269
+  m_Offset: {x: -0.21817948, y: -0.010360482}
+  m_Radius: 0.25461665
 --- !u!61 &637214138
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -316764,7 +316766,7 @@ MonoBehaviour:
         m_MethodName: Teleport
         m_Mode: 2
         m_Arguments:
-          m_ObjectArgument: {fileID: 957339623}
+          m_ObjectArgument: {fileID: 1850146764}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Transform, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
@@ -319195,7 +319197,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1.04}
+    oldSize: {x: 1, y: 1.02}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -319391,8 +319393,8 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.38181376, y: 0.14798725}
-  m_Radius: 0.64679253
+  m_Offset: {x: -0.5934372, y: 0.081161976}
+  m_Radius: 0.4500351
 --- !u!61 &1236308574
 BoxCollider2D:
   m_ObjectHideFlags: 0
