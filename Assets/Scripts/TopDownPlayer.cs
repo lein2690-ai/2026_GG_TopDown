@@ -64,7 +64,7 @@ public class TopDownPlayer : MonoBehaviour
             frameIndex = 0;
         }
 
-        if (currentSprites != null && currentSprites.Length > 0)
+        if (currentSprites != null && currentSprites.Length > 0 && sr != null)
         {
             sr.sprite = currentSprites[frameIndex];
         }

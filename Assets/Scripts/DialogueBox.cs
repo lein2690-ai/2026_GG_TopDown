@@ -20,6 +20,7 @@ public class DialogueBox : MonoBehaviour
     private int index = 0;
     private bool choosing = false;
     public UnityEvent onDialogueEnd;
+    public bool IsDialogueActive => isOpen;
 
     void Update()
     {
