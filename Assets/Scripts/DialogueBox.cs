@@ -41,7 +41,7 @@ public class DialogueBox : MonoBehaviour
     public void Open(Talk talk)
     {
         current = talk;
-        onDialogueEnd = talk.onTalkEnd; // 핵심: E키로 대화를 열 때도 On Talk End 이벤트 자동 연결
+        onDialogueEnd = talk.onTalkEnd;
         index = 0;
         isOpen = true;
         panel.SetActive(true);
@@ -50,6 +50,15 @@ public class DialogueBox : MonoBehaviour
 
     void ShowLine()
     {
+        // 설정한 대사 줄 번호에 도달했을 때 기존 BGM을 1.5초간 페이드 아웃 후 새 노래 재생
+        if (current.talkBGM != null && index == current.bgmStartLineIndex)
+        {
+            if (BGMManager.instance != null)
+            {
+                BGMManager.instance.FadeOutAndPlay(current.oldBGM, current.talkBGM, 1.5f);
+            }
+        }
+
         nameText.text = current.lines[index].speaker;
         bodyText.text = current.lines[index].text;
         bool last = index == current.lines.Length - 1;
@@ -98,4 +107,3 @@ public class DialogueBox : MonoBehaviour
         }
     }
 }
-

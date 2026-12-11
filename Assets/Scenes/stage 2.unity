@@ -151,6 +151,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -173,6 +174,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &972550
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -521,6 +525,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uBC14\uD150\uB354"
     text: "\uC5B4\uC11C\uC624\uC2ED\uC2DC\uC624."
@@ -551,6 +556,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &31476904
 GameObject:
   m_ObjectHideFlags: 0
@@ -811,6 +819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC624\uB2E4\uC758 \uC218\uCCA9\uC774\uB2E4."
@@ -850,6 +859,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &33558867
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1131,6 +1143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -1153,6 +1166,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &87444045
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1770,6 +1786,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "...\uC73D"
@@ -1808,6 +1825,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &142739059
 GameObject:
   m_ObjectHideFlags: 0
@@ -1837,6 +1857,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
@@ -1855,6 +1876,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &142739061
 Transform:
   m_ObjectHideFlags: 0
@@ -1905,7 +1929,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 338c785ff7f15fc4386d9c6674040a72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  moveSpeed: 2
+  moveSpeed: 3
   chaseRange: 5
   player: {fileID: 591783090}
   dialogueBox: {fileID: 1224488469}
@@ -1965,6 +1989,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -1979,6 +2004,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &150805899
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -2269,6 +2297,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCD0C\uC7A5"
     text: "\uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
@@ -2287,6 +2316,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &167266371
 Transform:
   m_ObjectHideFlags: 0
@@ -2334,6 +2366,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -2356,6 +2389,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &181839117
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -2953,6 +2989,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -2967,6 +3004,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &240514914
 SpriteRenderer:
   serializedVersion: 2
@@ -3070,6 +3110,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCD0C\uC7A5"
     text: "\uADF8\uB7F0\uAC00...\n\uB9C8\uC74C\uC774 \uBC14\uB00C\uBA74 \uCC3E\uC544\uC624\uB834"
@@ -3088,6 +3129,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &298935704
 Transform:
   m_ObjectHideFlags: 0
@@ -3447,6 +3491,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "\uC65C \uC544\uC9C1\uB3C4 \uC5EC\uAE30\uC5D0 \uC788\uB294 \uAC70\uC57C..."
@@ -3461,7 +3506,7 @@ MonoBehaviour:
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\uCF54\uD1A0\uD558. "
+    text: "\uCF54\uD1A0\uD558..."
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
@@ -3473,25 +3518,36 @@ MonoBehaviour:
     portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uC5BC\uB978 \uCE58\uB8CC\uD558\uB7EC \uAC00\uC790....\uC751?"
+    text: "\uC5BC\uB978 \uCE58\uB8CC\uD558\uB7EC \uAC00\uC790..."
     portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\uCF54\uD1A0\uD558, \uB2E4\uC790\uC774\uC640 \uAC19\uC774 \uC0AC\uB78C\uC744
-      \uAD6C\uD558\uB294 \uD3B8\uC5D0 \uC11C \uC918."
+    text: "\uCF54\uD1A0\uD558,"
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\uADF8\uAC8C \uB108\uD55C\uD14C\uB3C4 \uC88B\uACE0... \uBB34\uC5C7\uBCF4\uB2E4
-      \uB0B4\uAC00 \uBC14\uB77C\uB294 \uC77C\uC774\uC57C."
+    text: "\uB2E4\uC790\uC774\uC640 \uAC19\uC774 \uC0AC\uB78C\uC744 \uAD6C\uD558\uB294
+      \uD3B8\uC5D0 \uC11C \uC918."
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uADF8\uAC8C \uB108\uD55C\uD14C\uB3C4 \uC88B\uACE0..."
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uBB34\uC5C7\uBCF4\uB2E4 \uB0B4\uAC00 \uBC14\uB77C\uB294 \uC77C\uC774\uC57C."
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uCF54\uD1A0\uD558"
-    text: "\uB098\uD55C\uD14C\uB3C4 \uC88B\uC740 \uAC78... \uC5B4\uB5BB\uAC8C \uC54C\uC544..."
+    text: "\uB098\uD55C\uD14C\uB3C4 \uC88B\uC740 \uAC78... \uC5B4\uB5BB\uAC8C \uC54C\uC544...?"
     portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
     portraitSize: {x: 700, y: 900}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
-    text: "\uADF8\uC57C \uB09C \uB108\uC758 \uAC00\uC871\uC774\uC796\uC544."
+    text: "\uADF8\uC57C,"
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: "\uB09C \uB108\uC758 \uAC00\uC871\uC774\uC796\uC544."
     portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
     portraitSize: {x: 700, y: 1150}
   - speaker: "\uCF54\uD1A0\uD558"
@@ -3502,6 +3558,10 @@ MonoBehaviour:
     text: "\uADF8\uB807\uAC8C \uD560\uAC8C."
     portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
     portraitSize: {x: 700, y: 900}
+  - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
+    text: ...
+    portrait: {fileID: -3659821740154500664, guid: 7fce209ccfe634f498eeba98bd9844a7, type: 3}
+    portraitSize: {x: 700, y: 1150}
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uC0AC\uB78C\uC740 \uC790\uC2E0\uC744 \uAD6C\uC81C\uD558\uAE30 \uC704\uD574
       \uC0B4\uC544\uAC04\uB2E4, \uB77C..."
@@ -3519,6 +3579,10 @@ MonoBehaviour:
     text: ...
     portrait: {fileID: 4130640169021434097, guid: 49071a7bb3ff7f64c8a238d7b17516fa, type: 3}
     portraitSize: {x: 700, y: 1150}
+  - speaker: "\uCF54\uD1A0\uD558"
+    text: ...
+    portrait: {fileID: 4110931291447628623, guid: ef08449aaa60df54585ed6aed3fd26eb, type: 3}
+    portraitSize: {x: 700, y: 900}
   - speaker: 
     text: "\uD3B8\uD788 \uC26C\uC5B4, \uC624\uB2E4..."
     portrait: {fileID: 0}
@@ -3552,6 +3616,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  talkBGM: {fileID: 8300000, guid: 5fc18d792b68f344c922945cfee40038, type: 3}
+  oldBGM: {fileID: 2037392017}
+  bgmStartLineIndex: 3
 --- !u!4 &318882608
 Transform:
   m_ObjectHideFlags: 0
@@ -3736,6 +3803,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uCC3D\uACE0\uB2E4."
@@ -3758,6 +3826,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &357445371
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -3947,6 +4018,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -3969,6 +4041,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &366745103
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -4156,6 +4231,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -4170,6 +4246,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &398545764
 SpriteRenderer:
   serializedVersion: 2
@@ -4276,6 +4355,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -4298,6 +4378,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &401658217
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -4590,6 +4673,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCD0C\uC7A5"
     text: "\uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
@@ -4608,6 +4692,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &435508780
 GameObject:
   m_ObjectHideFlags: 0
@@ -4638,6 +4725,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -4652,6 +4740,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &435508782
 SpriteRenderer:
   serializedVersion: 2
@@ -4758,6 +4849,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uCC98\uC74C \uBCF4\uB294 \uC758\uC790\uB2E4. "
@@ -4780,6 +4872,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &436606979
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -4969,6 +5064,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uB610 \uBC18\uC9DD\uAC70\uB9B0\uB2E4."
@@ -5054,6 +5150,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &444161121
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -5243,6 +5342,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 0
   lines:
   - speaker: 
     text: "\uC591\uCD08\uB2E4."
@@ -5285,6 +5385,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &444366137
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -5471,6 +5574,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uADF8\uB798, \uADF8\uB7FC \uADF8\uB807\uAC8C \uD574."
@@ -5489,6 +5593,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &463354038
 Transform:
   m_ObjectHideFlags: 0
@@ -5612,7 +5719,7 @@ Camera:
   far clip plane: 1000
   field of view: 34
   orthographic: 1
-  orthographic size: 1.57
+  orthographic size: 2.5714285
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -5656,7 +5763,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
   m_ComponentVersion: 1
-  m_AssetsPPU: 100
+  m_AssetsPPU: 70
   m_RefResolutionX: 500
   m_RefResolutionY: 300
   m_CropFrame: 0
@@ -6334,6 +6441,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uBE48 \uD654\uBD84\uC774\uB2E4."
@@ -6384,6 +6492,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &596861188
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -6541,6 +6652,98 @@ Transform:
   - {fileID: 1632735865}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &606265950
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 606265953}
+  - component: {fileID: 606265952}
+  - component: {fileID: 606265951}
+  m_Layer: 0
+  m_Name: EndingBGMTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &606265951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606265950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ecbbb27960a0df4c905bd6488faab47, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BGMTrigger
+  targetBGM: {fileID: 8300000, guid: 5fc18d792b68f344c922945cfee40038, type: 3}
+--- !u!61 &606265952
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606265950}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0.17497063, y: 0.08998108}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 0.45009232, y: 0.40011597}
+  m_EdgeRadius: 0
+--- !u!4 &606265953
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 606265950}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 34.79, y: -147.58, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &619394800
 GameObject:
   m_ObjectHideFlags: 0
@@ -6657,6 +6860,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -6679,6 +6883,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &637214137
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -6866,6 +7073,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -6880,6 +7088,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &652966767
 SpriteRenderer:
   serializedVersion: 2
@@ -11881,6 +12092,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: 
     text: ...
@@ -11943,6 +12155,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &769728174
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -12161,6 +12376,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -12175,6 +12391,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &783153587
 SpriteRenderer:
   serializedVersion: 2
@@ -12564,6 +12783,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
@@ -12582,6 +12802,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &836593017
 GameObject:
   m_ObjectHideFlags: 0
@@ -12645,6 +12868,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -12667,6 +12891,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &845306828
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -12959,6 +13186,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uADF8\uB798, \uADF8\uB7FC \uADF8\uB807\uAC8C \uD574."
@@ -12977,6 +13205,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &859393504
 Transform:
   m_ObjectHideFlags: 0
@@ -13037,6 +13268,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -13051,6 +13283,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &861065410
 SpriteRenderer:
   serializedVersion: 2
@@ -13671,6 +13906,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -13693,6 +13929,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &908688041
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -13879,6 +14118,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: ...?
@@ -13983,6 +14223,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &928731499
 Transform:
   m_ObjectHideFlags: 0
@@ -81271,6 +81514,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -81285,6 +81529,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &998331015
 SpriteRenderer:
   serializedVersion: 2
@@ -368221,6 +368468,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558 "
     text: "\uBCF4\uC2A4, \uBB34\uC2A8 \uC77C\uB85C \uBD80\uB974\uC168\uB098\uC694?"
@@ -368280,6 +368528,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1049557264
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -438301,6 +438552,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uD45C\uC9C0\uD310\uC774\uB2E4."
@@ -438323,6 +438575,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &1109661922
 GameObject:
   m_ObjectHideFlags: 0
@@ -438386,6 +438641,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC624\uB2E4\uB97C \uB9CC\uB098\uACE0 \uC2F6\uC9C0 \uC54A\uC544..."
@@ -438404,6 +438660,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &1122645871
 Transform:
   m_ObjectHideFlags: 0
@@ -438527,6 +438786,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -438549,6 +438809,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1140649629
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -439648,6 +439911,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: ???
     text: "\uC624~ \uC0DD\uAC01\uBCF4\uB2E4 \uBE68\uB9AC \uC624\uC168\uB124\uC694?"
@@ -439748,6 +440012,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1226622297
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -439937,6 +440204,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uB2E4\uC790\uC774 \uC624\uC0AC\uBB34"
     text: ...
@@ -439984,6 +440252,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1236308573
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -440172,6 +440443,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uAC14\uB2E4 \uC624\uBA74 \uCE74\uB808 \uB9CC\uB4E4\uC5B4\uC904\uAC8C."
@@ -440190,6 +440462,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &1282724554
 Transform:
   m_ObjectHideFlags: 0
@@ -440356,6 +440631,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC870\uC9C1\uC6D0\uC744 \uC774\uACBC\uB2E4."
@@ -440374,6 +440650,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &1305002904
 Transform:
   m_ObjectHideFlags: 0
@@ -440557,6 +440836,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -440571,6 +440851,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &1332222846
 SpriteRenderer:
   serializedVersion: 2
@@ -440905,6 +441188,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "\uC624\uB2E4, \uC548\uB155"
@@ -441009,6 +441293,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1374202773
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -441212,6 +441499,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uC624\uB2E4 \uC0AC\uCFE0\uB178\uC2A4\uCF00"
     text: "\uADF8\uB798, \uADF8\uB7FC \uADF8\uB807\uAC8C \uD574."
@@ -441230,6 +441518,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &1405581899
 GameObject:
   m_ObjectHideFlags: 0
@@ -441260,6 +441551,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -441274,6 +441566,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &1405581901
 SpriteRenderer:
   serializedVersion: 2
@@ -441469,6 +441764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -441483,6 +441779,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &1419438489
 SpriteRenderer:
   serializedVersion: 2
@@ -441677,6 +441976,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: 
     text: ...
@@ -441739,6 +442039,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1434371747
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -441926,6 +442229,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -441940,6 +442244,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &1448098259
 SpriteRenderer:
   serializedVersion: 2
@@ -442137,6 +442444,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -442159,6 +442467,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1454226123
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -442436,6 +442747,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uB2E4\uC790\uC774 \uC624\uC0AC\uBB34"
     text: ...
@@ -442483,6 +442795,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1481923816
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -442766,6 +443081,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC218\uCCA9 \uC548\uC560..."
@@ -442788,6 +443104,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1524188817
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -443155,6 +443474,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCD0C\uC7A5"
     text: "\uADF8\uB7F0\uAC00...\n\uB9C8\uC74C\uC774 \uBC14\uB00C\uBA74 \uCC3E\uC544\uC624\uB834"
@@ -443173,6 +443493,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &1558067861
 GameObject:
   m_ObjectHideFlags: 0
@@ -443327,6 +443650,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "...\uC74F"
@@ -443361,6 +443685,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!114 &1567263068
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443503,6 +443830,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -443517,6 +443845,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!114 &1572704544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -443529,7 +443860,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 338c785ff7f15fc4386d9c6674040a72, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  moveSpeed: 2
+  moveSpeed: 3
   chaseRange: 5
   player: {fileID: 591783090}
   dialogueBox: {fileID: 1224488469}
@@ -443994,6 +444325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -444016,6 +444348,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1608038572
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -444205,6 +444540,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -444227,6 +444563,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1628291642
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -444837,6 +445176,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC9D0\uC774\uB2E4."
@@ -444859,6 +445199,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1728673212
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -445079,6 +445422,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: 
     text: ...
@@ -445141,6 +445485,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1743517872
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -445328,6 +445675,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -445342,6 +445690,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &1753191164
 SpriteRenderer:
   serializedVersion: 2
@@ -445539,6 +445890,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uC5F4\uC1E0\uB97C \uC5BB\uC5C8\uB2E4."
@@ -445565,6 +445917,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1796795463
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -445751,6 +446106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "\uC624\uB2E4!!!"
@@ -445769,6 +446125,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &1798286402
 Transform:
   m_ObjectHideFlags: 0
@@ -445904,6 +446263,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCF54\uD1A0\uD558"
     text: "\uC624\uB2E4, \uC548\uB155"
@@ -446008,6 +446368,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1833273040
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -446199,6 +446562,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -446221,6 +446585,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1849570018
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -446376,6 +446743,149 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1586672602}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1850656501
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1850656504}
+  - component: {fileID: 1850656503}
+  - component: {fileID: 1850656502}
+  m_Layer: 0
+  m_Name: BGMManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1850656502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850656501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b83fef5952ebbd14abea6a73ca118b7c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BGMManager
+  titleSceneName: Title
+--- !u!82 &1850656503
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850656501}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 5fc18d792b68f344c922945cfee40038, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 0.3
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1850656504
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1850656501}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 34.96, y: -147.43, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1864308625
@@ -446756,6 +447266,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCD0C\uC7A5"
     text: "\uC815\uB9D0 \uBBF8\uC548\uD558\uACE0 \uACE0\uB9D9\uB2E4...\n\uB2E4\uC74C\uC5D0
@@ -446775,6 +447286,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!4 &1899359637
 Transform:
   m_ObjectHideFlags: 0
@@ -447011,6 +447525,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "\uACE0\uC591\uC774\uB2E4."
@@ -447033,6 +447548,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &1914353943
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -447372,6 +447890,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines:
   - speaker: "\uCD0C\uC7A5"
     text: "\uADF8\uB7F0\uAC00...\n\uB9C8\uC74C\uC774 \uBC14\uB00C\uBA74 \uCC3E\uC544\uC624\uB834"
@@ -447390,6 +447909,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1 &1957495961
 GameObject:
   m_ObjectHideFlags: 0
@@ -447602,6 +448124,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Talk
+  isUnlocked: 1
   lines: []
   choice1: 
   choice2: 
@@ -447616,6 +448139,9 @@ MonoBehaviour:
   onTalkEnd:
     m_PersistentCalls:
       m_Calls: []
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!212 &1967755638
 SpriteRenderer:
   serializedVersion: 2
@@ -447767,6 +448293,135 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2030355067}
   m_CullTransparentMesh: 1
+--- !u!1 &2037392016
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2037392018}
+  - component: {fileID: 2037392017}
+  m_Layer: 0
+  m_Name: BGM
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &2037392017
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2037392016}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 1c6d83d5303a463b26c33546eff30535, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.3
+  m_Pitch: 1
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &2037392018
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2037392016}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 61.18696, y: 68.15578, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2059536982
 GameObject:
   m_ObjectHideFlags: 0
@@ -448164,6 +448819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "< \uB208\uBB3C\uC744 \uD758\uB9AC\uB294 \uBE5B\uACFC \uBC14\uB85C \uB9C8\uC8FC\uD55C
@@ -448199,7 +448855,22 @@ MonoBehaviour:
   dialogueBox: {fileID: 1224488469}
   onTalkEnd:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 444366136}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: Unlock
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!58 &2145626998
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -448369,6 +449040,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d20187a9b0f663d49953a126f412ca5a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  isUnlocked: 1
   lines:
   - speaker: 
     text: "< \uB208\uBB3C\uC744 \uD758\uB9AC\uB294 \uBE5B\uACFC \uB208\uC744 \uB9DE\uCD94\uB294
@@ -448412,7 +449084,22 @@ MonoBehaviour:
   dialogueBox: {fileID: 1224488469}
   onTalkEnd:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 444366136}
+        m_TargetAssemblyTypeName: Talk, Assembly-CSharp
+        m_MethodName: Unlock
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  talkBGM: {fileID: 0}
+  oldBGM: {fileID: 0}
+  bgmStartLineIndex: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -448501,3 +449188,6 @@ SceneRoots:
   - {fileID: 38592872}
   - {fileID: 1798286402}
   - {fileID: 318882608}
+  - {fileID: 2037392018}
+  - {fileID: 1850656504}
+  - {fileID: 606265953}
